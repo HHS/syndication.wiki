@@ -161,45 +161,45 @@ Appendix B: MetaData
 
 ### Html Type
 
-- Name
+- **Name**
 The name of the content as it will appear on the storefront, in the API, and the admin console
-- Source Url
+- **Source Url**
 Where the content is actually hosted - this must be the real, public facing, openly accessible absolute url to the content, e.g. http://www.cdc.gov/features/learn-about-zika/index.html
-- Structured Type
-If your content supports structured content markup compatible with that found on http://www.schema.org, you can specify your structured type here. At time of writing, the system supports the: BlogPosting, NewsArticle, and - - Article types
-Language
+- **Structured Type**
+If your content supports structured content markup compatible with that found on http://www.schema.org, you can specify your structured type here. At time of writing, the system supports the: BlogPosting, NewsArticle, and Article types
+- **Language**
 The languages supported by the system are controlled by administrators. If the language you need isn’t on the list, request it by emailing syndicationadmin@hhs.gov
-Source
+- **Source**
 The source agency for the content. The list of agencies is controlled by administrators. If your agency isn’t listed, request it by emailing syndicationadmin@hhs.gov
-Created By
+- **Created By**
 You can specify your particular group or division here, something more specific than your agency
-Description
+- **Description**
 This should be a 1-3 sentence description of the content itself. This text is indexed by the syndication search engine
-Target Url
+- **Target Url**
 If the content requires an additional link that is different than where the content is actually hosted, it can optionally be supplied here. This is a rather specific use case, and is most useful for other media types, such as infographic - where the source is the location of the image, and the target is a web page containing additional information about the topic.
-Custom Thumbnail Url
+- **Custom Thumbnail Url**
 The system will generate thumbnails for content automatically by rendering the extracted content in a virtual browser and taking a screenshot. This may or may not make an attractive image for your content. If you would like to supply your own thumbnail instead, provide a URL to it here (it will override the generated one).
-Custom Preview Url
+- **Custom Preview Url**
 The system will generate preview images (large thumbnails) for content automatically by rendering the extracted content in a virtual browser and taking a screenshot. This may or may not make an attractive image for your content. If you would like to supply your own preview image instead, provide a URL to it here (it will override the generated one).
-Date Syndication Captured
+- **Date Syndication Captured**
 The date the content was added to the syndication system
-Date Syndication Updated
+- **Date Syndication Updated**
 The last time the content was modified in some way in the syndication engine
-Date Syndication Visible
+- **Date Syndication Visible**
 If the content should remain hidden from the storefront until a certain date, it can be set here. Any past dates mean the content will be visible - future dates mean content will be hidden until that date
-Date Content Authored
+- **Date Content Authored**
 If the authorship of the content is different than the date it was pushed to syndication and that is important for you to show, you can set that date here
-Date Content Updated
+- **Date Content Updated**
 The date the content was updated, regardless of when updates were made in syndication. For instance, if the content has remained unchanged since 2014, but you added new tags to the content in 2016, the Date Syndication Updated would be 2016, but you could maintain that the content itself is unchanged since Date Content Updated.
-Date Content Published
+- **Date Content Published**
 If the date the content was first published (to the web, world, whatever) is something you need to keep track of, you can set it here
-Date Content Reviewed
+- **Date Content Reviewed**
 If you have some kind of an internal audit process or legal review or the like, and need to keep track of that date, you can do that here
-Active
+- **Active**
 All content is active by default. If you deactivate it, it essentially disappears from the system without actually getting deleted.
-Visible in Storefront
+- **Visible in Storefront**
 If you need content to exist in the system, and be available via API services, but don’t want it to appear in the HHS storefront, you can disable this checkbox.
-Manually Managed
+- **Manually Managed**
 Content added to the system via the syndicationAdmin application will have this box enabled by default. It means the content entered the system by hand, and not from an automatic process. This will flag the content for nightly update checks. If this checkbox is disabled, the content will not try to update itself daily - rather it will wait for real-time updates from your CMS.
-External GUID
+- **External GUID**
 If you have an external unique identifier, such as a CMS id, a real GUID, or something else, and would like to keep track of that here, you can.
