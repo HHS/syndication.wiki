@@ -50,3 +50,24 @@ We’ll be using the HHS staging server for this example. You can request access
 
 1. Log in using your publisher credentials at https://stage-syndicationadmin.digitalmedia.hhs.gov
 ![image](images/Screenshot2016-03-1011.57.48.png)
+
+2. Click on the Media/Htmls link
+![image](images/Screenshot2016-03-1011.59.38.png)
+
+3. Click “+ New”
+![image](images/Screenshot2016-03-1012.02.11.png)
+
+4. Fill in the metadata for your content. A name, source url, language, and source are required. A Description is strongly recommended. This step will use a CDC article as an example (see screenshot below). Several dates are required too, but these are filled in automatically for you and can be left with their default settings in virtually all cases. All other fields are optional, and their use is described in Appendix B.
+![image](images/Screenshot2016-03-1012.08.00.png)
+
+5. It is strongly recommended you use the “Verify URL” button before saving your content. This will run the content through a content extraction first-pass to ensure the URL is valid, the content is marked up, and it’s for you to verify the content extracted as expected.
+![image](images/Screenshot2016-03-1012.20.00.png)
+
+6. Click the “Create” button on the bottom of of the page to save your content. If there were errors, they should be highlighted in red and you will have the chance to correct them and try again, otherwise, you will see a page like that pictured below when the content is successfully added.
+![image](images/Screenshot2016-03-1012.22.37.png)
+
+7. Now you will want to add a few meta tags. The tagging system is a flat list of tags that support multiple languages and types. Pick your language and type, and then start typing the name of the tag you wish to add. If a tag by the same name is already in the system, it will popup and a suggest. Reuse existing tags whenever possible. Tags can be a single word or a short phrase. Avoid sentences and punctuation when tagging. If the tag you wish to use doesn’t exist, pausing a moment after typing will allow you to create a new tag. This new tag will be available for you to use again in the future. Click “Save Tags” when complete.
+![image](images/Screenshot2016-03-1012.28.47.png)
+
+8. The content is now available in the Syndication Storefront. You can find it’s storefront link listed with the other meta data, or see it on the main page at https://stage-digitalmedia.hhs.gov
+
