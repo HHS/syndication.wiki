@@ -106,7 +106,7 @@ The markup exists in the form of a CSS class, and must be applied to a \<div\>. 
 In the above example, there is a single part of the page that you would like to syndicate. Everything inside the syndicate <div> will be included (save for styles & scripts) and everything outside the syndicate <div> will be excluded. This is the most common use-case.
 
 ### Example 2: Multiple \<div\> markup
-The markup exists in the form of a CSS class, and must be applied to a <div>. Other HTML elements are ignored. 
+The markup exists in the form of a CSS class, and must be applied to a \<div\>. Other HTML elements are ignored. 
 
 This example is very similar to Example 1, except that it shows how multiple syndicate \<div\>s can be used. **Nesting syndicate \<div\>s is not allowed**, but having more than one on a page is fine. The Syndication engine will combine these separate \<div\>s together during content extraction.
 
