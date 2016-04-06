@@ -77,7 +77,7 @@ Syndication markup is simple and straightforward. It allows the system to identi
 
 ### Example 1: Single \<div\> markup
 
-The markup exists in the form of a CSS class, and must be applied to a <div>. Other HTML elements are ignored. 
+The markup exists in the form of a CSS class, and must be applied to a \<div\>. Other HTML elements are ignored. 
 
     <html>
     <head>
