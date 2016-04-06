@@ -23,4 +23,4 @@ The Syndication API is a ReSTful, JSON API designed around the whitehouse.gov AP
   - We use in-memory caching where ever possible to handle large volumes of traffic. Complex queries can be expensive, so minimizing the number of times that work must be done is vital
 
 ### Links
-(Syndication API)[https://api.digitalmedia.hhs.gov]
+[Syndication API](https://api.digitalmedia.hhs.gov)
