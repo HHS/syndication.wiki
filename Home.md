@@ -1,2 +1,3 @@
-HHS Digital Media Syndication
-=====================================
+HHS Digital Media Services (Syndication)
+=========================================
+
