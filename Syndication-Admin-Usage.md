@@ -75,7 +75,7 @@ Appendix A: Markup
 --------------------------------------------
 Syndication markup is simple and straightforward. It allows the system to identify the exact content that you would like to deliver and extract it from your page. It is a requirement of using the content syndication system at HHS. 
 
-### Example 1: Single <div> markup
+### Example 1: Single \<div\> markup
 
 The markup exists in the form of a CSS class, and must be applied to a <div>. Other HTML elements are ignored. 
 
