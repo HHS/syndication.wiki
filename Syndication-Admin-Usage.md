@@ -49,4 +49,4 @@ Adding an HTML page to Syndication
 We’ll be using the HHS staging server for this example. You can request access to this by sending an email to syndicationadmin@hhs.gov.
 
 1. Log in using your publisher credentials at https://stage-syndicationadmin.digitalmedia.hhs.gov
-![image](images/01.png)
+![image](images/Screenshot2016-03-1011.57.48.png)
