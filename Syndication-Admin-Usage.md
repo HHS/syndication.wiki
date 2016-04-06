@@ -38,3 +38,14 @@ Complete list of Staging and Production URLS
 - **Storefront**: https://stage-digitalmedia.hhs.gov
 - **API**: https://stage-api.digitalmedia.hhs.gov
 - **Admin**: https://stage-syndicationadmin.digitalmedia.hhs.gov
+
+### Production
+- **Storefront**: https://digitalmedia.hhs.gov
+- **API**: https://api.digitalmedia.hhs.gov
+- **Admin**: https://syndicationadmin.digitalmedia.hhs.gov
+
+Adding an HTML page to Syndication
+---------------------------------------------
+We’ll be using the HHS staging server for this example. You can request access to this by sending an email to syndicationadmin@hhs.gov.
+
+1. Log in using your publisher credentials at https://stage-syndicationadmin.digitalmedia.hhs.gov
