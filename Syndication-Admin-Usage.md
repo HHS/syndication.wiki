@@ -50,4 +50,4 @@ We’ll be using the HHS staging server for this example. You can request access
 
 1. Log in using your publisher credentials at https://stage-syndicationadmin.digitalmedia.hhs.gov
 
-[[images/01.png]]
+![image](images/Screenshot2016-03-1011.57.48.png)
