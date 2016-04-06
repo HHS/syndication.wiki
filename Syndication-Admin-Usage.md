@@ -102,3 +102,104 @@ The markup exists in the form of a CSS class, and must be applied to a \<div\>. 
         </div>
     </body>
     </html>
+
+In the above example, there is a single part of the page that you would like to syndicate. Everything inside the syndicate <div> will be included (save for styles & scripts) and everything outside the syndicate <div> will be excluded. This is the most common use-case.
+
+### Example 2: Multiple \<div\> markup
+The markup exists in the form of a CSS class, and must be applied to a <div>. Other HTML elements are ignored. 
+
+This example is very similar to Example 1, except that it shows how multiple syndicate \<div\>s can be used. **Nesting syndicate \<div\>s is not allowed**, but having more than one on a page is fine. The Syndication engine will combine these separate \<div\>s together during content extraction.
+
+    <html>
+    <head>
+        <title>My Page for Syndication</title>
+        <style>
+            …
+        </style>
+    </head>
+    <body>
+        <div class=”navbar”>
+            This is the navbar on the page with many links and organizational logos
+        </div>
+    
+        <div class=”syndicate”>
+            <div>
+                This is the first half of the main content of the article and this represents part of the content I would like syndicate. It can contain all the normal html elements, however, inline styles and scripts will be stripped! Do not rely on css for readability.
+            </div>
+        </div>
+    
+        <div>
+            This is something I want on my page, but not on my syndicated page.
+        </div>
+    
+        <div class=”syndicate”>
+            <div>
+                This is the second half of the content I would like to syndicate. Maybe the first half was a table of contents and an abstract, and this half is the meat of the page.
+            </div>
+        </div>
+    
+        <div>
+            This is something else I want on my page, but not on my syndicated page. Maybe an in-line navigation bar, or related items tile or something else that doesn’t make sense from outside my own website.
+        </div>
+    
+        <div class=”syndicate”>
+            <div>
+                This is some special attribution, footnotes, additional links, etc… that I do want included for syndication.
+            </div>
+        </div>
+    
+        <div class=”footer”>
+            This is the footer on the page with many more links and other organizational messages
+        </div>
+    </body>
+    </html>
+
+In the above example, the engine would combine the three syndicate \<div\>s one after the other to form a new page consisting of (as described) the first half, second half, and special attribution. 
+
+Appendix B: MetaData
+--------------------------------------------
+
+### Html Type
+
+- Name
+The name of the content as it will appear on the storefront, in the API, and the admin console
+- Source Url
+Where the content is actually hosted - this must be the real, public facing, openly accessible absolute url to the content, e.g. http://www.cdc.gov/features/learn-about-zika/index.html
+- Structured Type
+If your content supports structured content markup compatible with that found on http://www.schema.org, you can specify your structured type here. At time of writing, the system supports the: BlogPosting, NewsArticle, and - - Article types
+Language
+The languages supported by the system are controlled by administrators. If the language you need isn’t on the list, request it by emailing syndicationadmin@hhs.gov
+Source
+The source agency for the content. The list of agencies is controlled by administrators. If your agency isn’t listed, request it by emailing syndicationadmin@hhs.gov
+Created By
+You can specify your particular group or division here, something more specific than your agency
+Description
+This should be a 1-3 sentence description of the content itself. This text is indexed by the syndication search engine
+Target Url
+If the content requires an additional link that is different than where the content is actually hosted, it can optionally be supplied here. This is a rather specific use case, and is most useful for other media types, such as infographic - where the source is the location of the image, and the target is a web page containing additional information about the topic.
+Custom Thumbnail Url
+The system will generate thumbnails for content automatically by rendering the extracted content in a virtual browser and taking a screenshot. This may or may not make an attractive image for your content. If you would like to supply your own thumbnail instead, provide a URL to it here (it will override the generated one).
+Custom Preview Url
+The system will generate preview images (large thumbnails) for content automatically by rendering the extracted content in a virtual browser and taking a screenshot. This may or may not make an attractive image for your content. If you would like to supply your own preview image instead, provide a URL to it here (it will override the generated one).
+Date Syndication Captured
+The date the content was added to the syndication system
+Date Syndication Updated
+The last time the content was modified in some way in the syndication engine
+Date Syndication Visible
+If the content should remain hidden from the storefront until a certain date, it can be set here. Any past dates mean the content will be visible - future dates mean content will be hidden until that date
+Date Content Authored
+If the authorship of the content is different than the date it was pushed to syndication and that is important for you to show, you can set that date here
+Date Content Updated
+The date the content was updated, regardless of when updates were made in syndication. For instance, if the content has remained unchanged since 2014, but you added new tags to the content in 2016, the Date Syndication Updated would be 2016, but you could maintain that the content itself is unchanged since Date Content Updated.
+Date Content Published
+If the date the content was first published (to the web, world, whatever) is something you need to keep track of, you can set it here
+Date Content Reviewed
+If you have some kind of an internal audit process or legal review or the like, and need to keep track of that date, you can do that here
+Active
+All content is active by default. If you deactivate it, it essentially disappears from the system without actually getting deleted.
+Visible in Storefront
+If you need content to exist in the system, and be available via API services, but don’t want it to appear in the HHS storefront, you can disable this checkbox.
+Manually Managed
+Content added to the system via the syndicationAdmin application will have this box enabled by default. It means the content entered the system by hand, and not from an automatic process. This will flag the content for nightly update checks. If this checkbox is disabled, the content will not try to update itself daily - rather it will wait for real-time updates from your CMS.
+External GUID
+If you have an external unique identifier, such as a CMS id, a real GUID, or something else, and would like to keep track of that here, you can.
