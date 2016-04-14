@@ -1,6 +1,8 @@
 Publishing Content with SyndicationAdmin
 ============================================
 
+![image](images/Syndiction_publishing_content.png)
+
 What You’ll need
 --------------------------------------------
 - **An active “Publisher” account**
