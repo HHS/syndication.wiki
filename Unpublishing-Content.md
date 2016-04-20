@@ -15,6 +15,7 @@ Disabling (archiving) content
 **Scenario**: Content that isn't ready for general release was accidentally published. Users of the storefront can see content that is either incomplete, incorrect, deprecated, or simply not ready for public consumption. You would like to make it invisible to the general public until such time that it's ready.
 
 **Action Plan**:
+
 1. Log into the SyndicationAdmin panel at [https://syndicationadmin.digitalmedia.hhs.gov](https://syndicationadmin.digitalmedia.hhs.gov) using your active publisher account.
 
 2. Find the content in question using the Media/Search Media Items menu on the left side of the page. You can search by multiple criteria - id, title, or url work best. Click on the item once you find it to display its 'show' page
@@ -35,6 +36,7 @@ Deleting (completely removing) content
 This should be used with great caution, and only when absolutely necessary, as anyone using this content will permanantly lose access to it once it is deleted.
 
 **Action Plan**:
+
 1. Log into the SyndicationAdmin panel at [https://syndicationadmin.digitalmedia.hhs.gov](https://syndicationadmin.digitalmedia.hhs.gov) using your active publisher account.
 
 2. Find the content in question using the Media/Search Media Items menu on the left side of the page. You can search by multiple criteria - id, title, or url work best. Click on the item once you find it to display its 'show' page
